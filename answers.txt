@@ -1,0 +1,7 @@
+1. Salt - nejauša rakstzīmju virkne, kas tiek pievienota parolei pirms tās hešēšanas un nepieciešama, lai vienādas paroles dažādiem lietotājiem radītu atšķirīgus hešus. Pat ja divi lietotāji izmanto vienu un to pašu paroli, viņu heši būs atšķirīgi.
+2. Paroļu glabāšana plaintext formā nozīmē, ka tās tiek saglabātas lasāmā veidā. Ikviens, kam ir piekļuve failam, varēs redzēt visas paroles.
+3. Brute-force uzbrukums - metode, kur parole tiek uzminēta, pārbaudot visas iespējamās kombinācijas. Lockout bloķē kontu uz noteiktu laiku pēc vairākām nepareizām mēģinājumu reizēm. 
+Risk score novērtē aizdomīgas darbības, piemēram, pieteikšanos no jaunas ierīces vai citas valsts, un, ja score ir augsts, sistēma var pieprasīt papildu pārbaudes vai īslaicīgi bloķēt piekļuvi.
+4. Parastā salīdzināšana ar == apstājas pie pirmās neatbilstības, tāpēc atbildes laiks ir atkarīgs no tā, cik rakstzīmju sakrīt, savukārt hmac.compare_digest salīdzina virknes vienādos laikos, neatkarīgi no sakritībām.
+5. Password policy - sistēma pieprasa drošas paroles (noteikts simbolu skaits ar lielajiem un maziem burtiem).
+2FA - pievieno otro drošības līmeni, kad pēc paroles ievades nepieciešama vēl viena pārbaude (ar SMS kodu vai autentifikatora lietotni).
